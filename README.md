@@ -1,122 +1,49 @@
-# 🩺 Cirrhosis Prediction using Machine Learning & Explainable AI
+# AI & Machine Learning – 3-Day Workshop
 
-## 📌 Project Overview
+## Overview
 
-This project was developed as **Assignment 1** during a 3-day workshop covering:
+This repository contains assignments, practical implementations, and hands-on projects completed as part of a 3-day workshop covering Artificial Intelligence and Machine Learning.
 
-- Machine Learning (ML)
+The workshop explores fundamental and advanced concepts through practical applications, including:
+
+- Machine Learning
+- Deep Learning
+- Neural Networks
 - Explainable Artificial Intelligence (XAI)
-- Deep Learning and Neural Networks
-- Agentic AI and AI Agents
+- Agentic AI
+- AI Agents
 
-The project focuses on applying Machine Learning algorithms to the Cirrhosis dataset and exploring Explainable AI techniques to understand model predictions and interpret feature contributions.
+## Assignments
 
-## 🎯 Objectives
+### Assignment 1 – Cirrhosis: Explainable Machine Learning
+Implementation of multiple machine learning models on the Cirrhosis dataset, incorporating explainability techniques to interpret model predictions.
 
-- Perform data preprocessing and exploratory data analysis.
-- Handle missing values and class imbalance.
-- Build and compare multiple Machine Learning classification models.
-- Evaluate model performance using appropriate classification metrics.
-- Apply Explainable AI techniques to interpret model predictions.
-- Explore feature effects and generate counterfactual explanations.
+### Assignment 2 – PyTorch Tabular MLP
+Implementation of Multi-Layer Perceptron (MLP) models using PyTorch for tabular regression and classification tasks, including model training, evaluation, and experimentation.
 
-## 🧠 Machine Learning Models
-
-The following classification algorithms are implemented:
-
-1. Logistic Regression
-2. Random Forest
-3. XGBoost
-4. K-Nearest Neighbors (KNN)
-5. Support Vector Machine (SVM)
-6. Decision Tree
-7. Gradient Boosting
-
-## 🔍 Explainable AI Techniques
-
-The project incorporates the following interpretability methods:
-
-- **SHAP:** Global and local feature contribution analysis.
-- **LIME:** Local explanations for individual predictions.
-- **PDP (Partial Dependence Plot):** Examines the relationship between selected features and model predictions.
-- **ICE (Individual Conditional Expectation):** Explores individual-level feature effects.
-- **Residual Analysis:** Examines prediction errors.
-- **Feyn:** Explores symbolic modelling.
-- **DiCE:** Generates counterfactual explanations.
-
-## ⚙️ Data Preprocessing
-
-The workflow includes:
-
-- Missing-value imputation.
-- Stratified train-test splitting.
-- SMOTENC for handling class imbalance.
-- One-hot encoding of categorical variables.
-- Standardisation of numerical features.
-
-The dataset's `Status` column is converted into a binary classification target:
-
-| Status | Target |
-|---|---|
-| D (Death) | 1 |
-| C (Censored) | 0 |
-| CL (Censored) | 0 |
-
-The `ID` and `N_Days` columns are excluded from the predictor variables.
-
-## 📊 Model Evaluation
-
-The models are evaluated using:
-
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- ROC-AUC
-- Confusion Matrix
-- Classification Report
-
-## 🛠️ Technologies & Libraries
+## Technologies Used
 
 - Python
 - Google Colab
-- NumPy
-- Pandas
+- PyTorch
 - Scikit-learn
-- Imbalanced-learn
-- XGBoost
-- SHAP
-- LIME
-- DiCE-ML
-- Feyn
+- Pandas
+- NumPy
 - Matplotlib
-- Seaborn
+- Explainable AI techniques
 
-## 🚀 How to Run
-
-1. Open the notebook `Cirrhosis_Explainable_ML_Colab.ipynb` in Google Colab.
-2. Run the installation and import cells.
-3. Upload the Cirrhosis Excel dataset when prompted.
-4. Execute the notebook cells.
-5. Explore the model evaluation results, visualisations and explainability outputs.
-
-## 📁 Repository Contents
+## Repository Structure
 
 ```text
-Cirrhosis_ML/
+AI_ML_3Day_Workshop/
 │
-├── Cirrhosis_Explainable_ML_Colab.ipynb
+├── Assignment_1_Cirrhosis/
+│
+├── Assignment_2_PyTorch_Tabular_MLP/
+│
 └── README.md
 ```
 
-The dataset can be uploaded separately when running the notebook.
+## Purpose
 
-## ⚠️ Important Note
-
-This assignment formulates the dataset as a binary classification problem, distinguishing death records from censored observations. It is not a formal survival-analysis model, and its predictions should not be interpreted as individual survival probabilities.
-
-## 👩‍💻 Acknowledgement
-
-Developed as **Assignment 1** as part of a 3-day workshop on Machine Learning, Explainable AI, Deep Learning, Neural Networks, Agentic AI and AI Agents.
-
-This project represents a practical exploration of Machine Learning model development, evaluation and interpretability.
+This repository serves as a record of my practical learning, experiments, and implementations throughout the 3-day AI and Machine Learning workshop.
